@@ -8,8 +8,13 @@ Do not request compaction or extra user review at internal milestones. Follow ho
 
 Use the record form selected in SKILL.md and the project's canonical task location.
 Default durable records to `.agent/<task-id>/`. Reconcile the current task's existing records instead of creating competing sets.
-The parent owns shared records and verifies executor reports against artifacts and evidence.
-Keep executor evidence separate. Establish one successor before shared-record ownership changes.
+The root owns global coordination records and verifies component reports against artifacts and evidence.
+An appointed team lead owns local records under its assigned component path, such as `.agent/<task-id>/tasks/<component-id>/`.
+Reuse the same record forms only where durable coordination needs them; do not create a second global record set.
+Keep local scheduling and recovery in that component scope.
+The root retains cross-team dependencies and the overall recovery route.
+Leaves own their plans and evidence, not coordination records unless explicitly assigned.
+Keep executor evidence separate. Establish one successor before record ownership changes.
 If durable storage is unavailable, report the facts that cannot survive a context transition.
 
 ## Admission and field ownership
@@ -20,7 +25,7 @@ Keep one authoritative location for each fact. Reference it from other records o
 
 | Record | Admitted content | Exit condition |
 | --- | --- | --- |
-| STATE.md | Current scope, constraining decisions, acceptance state, blockers, ownership, revisions, and active or unknown commands | Replace changed state and remove constraints that no longer apply |
+| STATE.md | Current scope, constraining decisions, acceptance state, blockers, ownership and coordination authority, revisions, and active or unknown commands | Replace changed state and remove constraints that no longer apply |
 | TODO.md | Unfinished task IDs, owners, dependencies, next actions, blockers, and acceptance links | Remove accepted work when remaining dependencies no longer need its row |
 | HANDOFF.md | Task status, next action, and the sections or artifacts needed for that action | Replace the recovery route when the next action changes |
 | plan.md | Implementation goal, non-goals, acceptance, decisions, selected depth, and rollback | Retain for a named implementation or review decision, then as historical evidence |
@@ -28,10 +33,13 @@ Keep one authoritative location for each fact. Reference it from other records o
 | evidence/review.md | Review scope, revision, reader, findings, triage, repairs, round count, and unresolved items | Retain under project evidence policy, outside default recovery reads |
 
 For delegated work, keep plans and evidence beside each slice's plan.
-Keep integrated evidence under the parent task root. Reference shared scope and acceptance instead of duplicating them.
+Keep team integration evidence under the assigned component path and final integrated evidence under the root task.
+Reference shared scope and acceptance instead of duplicating them.
 Keep transcripts, chronological updates, completed task catalogs, and verbose logs outside working records.
 Accepted dependency results may retain a short artifact and evidence reference while unfinished work still needs them.
 Agent completion does not establish task acceptance. Track relevant agent IDs separately from acceptance.
+For teams, record known descendant obligations and the lead's current authority and capacity constraints.
+Report component results and evidence references upward; do not copy every child record into root records.
 
 ## Replacement and exit
 
@@ -47,6 +55,7 @@ Keep the final result and evidence reference in the closure receipt, not as a gr
 Cancellation ends a task only after its obligations and command state are resolved or explicitly transferred.
 
 Close a task only after acceptance, required review, dependent work, and handoffs are complete.
+For a team, include known descendant obligations. Local closure does not close the root task.
 Confirm that modifying commands have stopped. Unknown process state prevents closure and conflicting writes.
 Resolve remaining obligations or transfer them to an identified owner and accessible task before closure.
 Do not mark unfinished or merely inactive work closed.
@@ -85,6 +94,9 @@ Records assist recovery but do not guarantee runtime context preservation.
 Before ownership transfer, establish that the previous owner's modifying commands have stopped.
 Record unknown process state and prevent conflicting writes until it is resolved.
 Give the successor task IDs, the next action, relevant record sections, and required inputs with their revisions.
+Preserve implementation depth, review state, repair round counts, and escalation conditions.
+For a team, transfer its bounded authority and known descendant obligations explicitly.
+Include descendant artifact/evidence references, supported status observations, and active or unknown modifying commands.
 Provide ignored or untracked inputs through explicit copies or accessible paths. Verify receiving-workspace access before dependent work.
 Do not copy transcripts or every project record into a brief.
 
@@ -119,7 +131,8 @@ A useful review may produce no change. Do not append a review outcome or update 
 
 Before writing, reread affected entries and the selector. Reconcile concurrent changes and preserve one writer at a time.
 If another writer changes the file, reread it before saving. Do not overwrite conflicting evidence silently.
-With a coordinator, executors return sourced candidates and the parent alone writes shared memory.
+With a coordinator, leaves and team leads return sourced candidates through their immediate parent.
+Only the root writes shared project memory.
 Without a coordinator, the task owner serializes updates with other sessions.
 Merge duplicates and replace corrected facts. Remove an entry and its selector when superseded, invalidated, or covered by authoritative documentation.
 If only an explicit historical question still needs it, retain its source outside default memory reads.

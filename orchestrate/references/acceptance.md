@@ -2,8 +2,10 @@
 
 ## Verification plan
 
-Define integrated acceptance before execution, including a stopping condition.
+The root defines final integrated acceptance before execution, including a stopping condition.
 Reference each implementation's required gates rather than inventing a second implementation review process.
+For a team, define component integration and local acceptance before child dispatch.
+The lead accepts the combined component; the root retains cross-team and final acceptance.
 For work without an implementation workflow, select evidence from impact, uncertainty, and governing requirements:
 
 | Risk | Default evidence |
@@ -17,6 +19,8 @@ Without a permitted fallback, keep required review blocked.
 Disclose any permitted self-review. Do not report it as independent review.
 If review is optional, report the limitation and decide from concrete risk.
 Risk does not weaken permissions, ownership, or isolation requirements.
+Coordination authority does not establish reviewer independence.
+Do not count a lead's acceptance of its own implementation as required independent review.
 
 ## Check cadence and stopping rule
 
@@ -51,10 +55,11 @@ checks against stable integrated artifacts; establish relevant writers stopped.
 
 Return specific findings to the responsible owner.
 Apply the implementation workflow's repair limits and escalation conditions to that assignment.
-Preserve those conditions when an executor changes. Forward required user decisions instead of resetting repair counts.
+Preserve review state and repair counts across replacement, team boundaries, and integration.
+Route required user decisions through the immediate parent to the root instead of resetting repair counts.
 For delegated work, use supported reassignment or provide a replacement with the complete brief and artifacts.
-The parent may repair parent-owned work.
-Before the parent assumes delegated repairs, transfer ownership under the execution-mode rules.
+A coordinator may repair its own implementation.
+Before it assumes delegated repairs, transfer ownership under the execution-mode rules.
 
 Retry with actionable evidence or a revised hypothesis. After repeated similar
 failures, reassess assumptions, dependencies, ownership, and task boundaries.
@@ -63,10 +68,21 @@ continue independent work, and escalate only blockers needing user decisions.
 
 ## Closure
 
-Track agent status and acceptance separately; use host-supported states rather
-than inventing enforced lifecycle semantics. Confirm required outputs, integration,
-verification, agent status, and stopped modifying commands. Report deliverables,
-key evidence, delegated IDs when exposed, and remaining gaps concisely. Do not
-repeat the entire work history or claim acceptance based on completion messages.
+Track agent status and acceptance separately; use supported observations without
+inventing lifecycle semantics or requiring unavailable control APIs.
+A lead remains responsible for known descendants until their obligations are resolved
+or explicitly transferred to an identified owner and accessible task.
+Before local closure, reconcile child outputs, component integration, required review,
+repair state, remaining obligations, and evidence that modifying commands stopped.
+Unknown modifying-command state prevents closure.
 
-Before final closure, complete the project memory review defined in context continuity.
+Root closure requires accepted component outputs, cross-team integration, final
+verification, and resolved or transferred obligations.
+Confirm agent status where the host exposes it; disclose unsupported controls and remaining unknowns.
+Do not claim closure while required work remains active, blocked, or unverified.
+Report deliverables, key evidence, delegated IDs when exposed, and remaining gaps concisely.
+Do not repeat the entire work history or claim acceptance based on completion messages.
+Reuse unchanged evidence under the ledger's validity conditions rather than rerunning every child check.
+
+Before final closure, the root completes the project memory review defined in context continuity.
+Team leads and leaves return sourced candidates through their immediate parent.

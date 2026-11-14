@@ -4,6 +4,17 @@ This file records published skill versions, with the newest version first.
 The version in `orchestrate/SKILL.md` identifies the current skill version.
 Unreleased entries describe changes before a tagged release.
 
+## 1.7.0 — 2026-11-14
+
+Unreleased.
+
+- Add optional hierarchical teams within delegated work while retaining Direct, Mixed, and Delegated execution modes.
+- Distinguish root ownership, explicitly appointed team leads, leaves, and immediate-parent escalation.
+- Gate child dispatch on exposed capabilities, permissions, coordination benefit, usable depth, and shared capacity with room for required reviewers.
+- Scope team briefs, results, and existing records to bounded components while keeping user communication and shared memory with the root.
+- Include team integration and known descendant obligations in acceptance without duplicating unchanged checks or resetting review and repair requirements.
+- Retain permitted flat or direct scheduling when nesting is unsupported, disabled, or unknown.
+
 ## 1.6.0 — 2026-10-24
 
 Release: [v1.6.0](https://github.com/caohaotiantian/orchestrate/releases/tag/v1.6.0)
