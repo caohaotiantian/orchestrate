@@ -3,7 +3,7 @@
 Use this reference when the selected mode includes delegated slices.
 Do not create slices or agent briefs for direct execution.
 
-Define acceptance before dispatch. Use the smallest useful dependency plan;
+For implementation, obtain the user confirmation required by SKILL.md before sending a write-enabled brief. Read-only investigation can proceed. Use the smallest useful dependency plan;
 avoid creating slices solely to increase utilization. Resolve critical shared
 interfaces before dependent implementation. Dispatch ready independent work;
 wait only when the next decision needs an outstanding result.
@@ -15,7 +15,9 @@ to read applicable project instructions and relevant skills.
 For implementation assignments, identify the implementation workflow and its entry point.
 When applicable, direct the implementer to use `three-loop-workflow` for its assigned change.
 Let the implementer choose depth and report required roles before dependent work starts.
-The brief's acceptance criteria remain constraints. Implementation detail may refine them without weakening them.
+Cite the latest confirmed outcome and acceptance. Distinguish decisions the user made, implementation choices delegated to this owner, and open user decisions.
+An open decision blocks writes that depend on it. Inherit confirmed terms without asking the user again.
+If another plausible interpretation changes the result, report the difference to the parent and pause affected implementation.
 
 ## Bounded teams
 
@@ -30,15 +32,15 @@ Use existing records under the assigned component path, not a separate team-reco
 
 ## Brief template
 
-- Task ID and objective:
+- Task ID, objective, and reference to the confirmed terms for implementation:
 - Expected deliverables:
 - Role: leaf or explicitly appointed team lead; immediate parent and escalation route:
 - Background and source paths:
 - Dependencies and interface contracts:
 - Workspace and owned files/resources:
 - Required starting revision and uncommitted inputs, with verification before dependent implementation:
-- Permitted operations and prohibited changes:
-- Applicable instructions, skills, and relevant memory sections or accessible references, with their reuse conditions:
+- Permitted operations, delegated choices, and decisions reserved for the user:
+- Applicable instructions and skills, and the practical effect and source of each relevant project lesson:
 - Implementation plan path and shared acceptance references:
 - Acceptance criteria and focused checks:
 - Required roles and capacity, with permitted review fallback:
@@ -61,6 +63,7 @@ Use existing records under the assigned component path, not a separate team-reco
 - Checks, artifact revision, outcomes, and evidence paths:
 - For teams: integrated component result, child artifact/evidence references, exposed descendant IDs and supported status observations, and unresolved descendant obligations:
 - Requests for scope, interface, workspace, roles, or user decisions:
+- Sourced lessons affecting active or future assignments, if any:
 - Remaining gaps, blockers, and required follow-up:
 - Modifying commands still active or unknown, including known descendants:
 
@@ -72,7 +75,7 @@ Assign independent review separately. A team lead's local acceptance does not es
 
 The immediate parent resolves executor requests within its authority.
 Escalate cross-team and user decisions to the root.
-Revise dependent assignments when a shared interface changes.
+Send affected owners the revised instruction and the output or check it changes. A file update alone does not notify a running agent. If the owner cannot be reached, keep its affected output pending verification against the revision.
 
 Revise affected slices when evidence changes dependencies or assumptions.
 Continue unaffected ready work. Cancel obsolete work through supported mechanisms.

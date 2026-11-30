@@ -2,7 +2,7 @@
 
 ## Verification plan
 
-The root defines final integrated acceptance before execution, including a stopping condition.
+For implementation, the root derives final integrated checks and the stopping condition from the outcome and criteria most recently confirmed by the user. For research, use the requested deliverables.
 Reference each implementation's required gates rather than inventing a second implementation review process.
 For a team, define component integration and local acceptance before child dispatch.
 The lead accepts the combined component; the root retains cross-team and final acceptance.
@@ -42,7 +42,7 @@ material uncertainty remains. Do not broaden tests merely because earlier tests
 passed. Broaden only when changed scope, failures, new evidence, or governing
 requirements justify it. Optional enhancements do not block acceptance.
 
-For each deliverable, inspect actual outputs and relevant changes, compare criteria,
+For each deliverable, inspect actual outputs and relevant changes against the applicable criteria,
 and independently validate critical evidence. For read-only research, validate
 sources rather than requiring a diff. Avoid reproducing every executor command;
 reproduce critical checks needed for acceptance and distinguish executor-reported
@@ -76,6 +76,7 @@ Before local closure, reconcile child outputs, component integration, required r
 repair state, remaining obligations, and evidence that modifying commands stopped.
 Unknown modifying-command state prevents closure.
 
+Trace each confirmed criterion, including corrections made during execution, to evidence from the integrated result. Recheck evidence affected by a correction.
 Root closure requires accepted component outputs, cross-team integration, final
 verification, and resolved or transferred obligations.
 Confirm agent status where the host exposes it; disclose unsupported controls and remaining unknowns.

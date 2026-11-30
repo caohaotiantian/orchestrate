@@ -34,7 +34,7 @@ Keep one authoritative location for each fact. Reference it from other records o
 
 For delegated work, keep plans and evidence beside each slice's plan.
 Keep team integration evidence under the assigned component path and final integrated evidence under the root task.
-Reference shared scope and acceptance instead of duplicating them.
+Keep the latest user-confirmed outcome, scope, criteria and confirmation source in one task record. Reference it from briefs and the recovery route. Keep pending changes distinct until confirmed.
 Keep transcripts, chronological updates, completed task catalogs, and verbose logs outside working records.
 Accepted dependency results may retain a short artifact and evidence reference while unfinished work still needs them.
 Agent completion does not establish task acceptance. Track relevant agent IDs separately from acceptance.
@@ -77,7 +77,7 @@ For an identified active task:
 
 1. Read HANDOFF.md for status and the next action.
 2. Read only the sections it names that affect that action.
-3. Check current user scope, relevant artifact revisions, ownership, and process state before dependent work.
+3. Recover the latest confirmed terms, pending decisions, and applicable project lessons. Check revisions, ownership, and process state before dependent work.
 4. Resolve conflicts from the relevant artifacts and evidence.
 5. Replace stale facts and continue the next ready action.
 
@@ -109,7 +109,7 @@ Retention is not a requirement to reload history. Physical deletion is separate 
 
 Use project-root MEMORY.md unless the project selects another location. Keep task state outside project memory.
 At entry, inspect only its selector or relevant headings. Read a detail section when its reuse condition matches the task.
-Pass relevant sections or accessible references to executors. A memory path does not require a whole-file read.
+Apply matching knowledge when proposing the outcome and checks. In each new assignment explain how a relevant lesson changes the work and point to its source.
 If relevant memory is unavailable, report the gap. Do not claim knowledge from missing context.
 
 Admit an entry only when all these conditions hold:
@@ -119,12 +119,20 @@ Admit an entry only when all these conditions hold:
 - Current instructions and authoritative project documentation do not already provide it.
 - Its scope, reuse condition, source, and invalidation condition are identifiable.
 
-Use dates for sourced decisions or observations, not as a task-completion diary.
-Place permanent project rules in the governing instructions and maintained operational facts in their authoritative documentation.
-Keep memory for otherwise missing exceptions, preferences, and lessons. Exclude unsupported habits, secrets, transcripts, and temporary status.
-Memory never grants authorization or overrides current instructions.
+After a verified delivery, substantive feedback, or an informative repair, name the future decision that would change. Choose the narrowest applicable home.
 
-At completion, review the available session for qualifying additions, corrections, and removals.
+| Observation | Action |
+| --- | --- |
+| The user states an enduring preference | Record the user's meaning and stated scope. Ask before applying it across projects. |
+| A one-time request or an inferred habit | Apply the request to this task. Confirm an inference with the user before treating it as a lasting preference. |
+| A verified project constraint | Use its governing document when a change there is in scope. When discovery needs help, point the memory selector to that source. |
+| A reusable practice | Record its trigger, next action, evidence and invalidation condition in project memory. |
+| A proposed workflow improvement | Keep the observed problem, consequence and verification idea in the task record. Validate it before adopting it locally and confirm wider scope before generalizing. |
+
+Exclude secrets, transcripts, and temporary status from memory. Memory never grants authorization or overrides current instructions.
+When a correction affects work in progress, the root tells affected owners which instruction, deliverable or check changed. Route through team leads where applicable.
+If contact is unavailable, put the correction on the recovery route. Verify the corrected output before acceptance.
+At closure reconcile any remaining additions, corrections, and removals.
 If missing context prevents a decision, inspect the specific relevant record and disclose the gap.
 Do not reload every old record to perform the review. Do not invent missing facts.
 A useful review may produce no change. Do not append a review outcome or update a date merely to prove review occurred.
