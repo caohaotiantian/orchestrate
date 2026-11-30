@@ -5,7 +5,7 @@ description: >
   or requests multi-agent orchestration. Own task allocation, dependencies,
   and integrated acceptance. Do not activate merely to inspect or edit this skill.
 metadata:
-  version: "1.7.0"
+  version: "1.8.0"
 ---
 
 # Orchestrate
@@ -31,6 +31,20 @@ Without that skill, use the project's implementation workflow and checks.
 Follow host instructions, permissions, and existing user authorization.
 Use only exposed native capabilities. Do not invent tools, agents, results,
 or evidence. Preserve explicit user requirements for delegation and role separation.
+
+## Confirm the implementation with the user
+
+For every new implementation, the root presents the intended user-visible outcome, scope, and observable acceptance criteria.
+Explain how to check the result. If reasonable readings would change it, give the choices, a recommendation, and the practical difference.
+Ask the user to confirm. One sentence can cover a Direct edit. Read-only discussion, discovery, and necessary planning records can proceed.
+
+Wait for an explicit answer before the first implementation edit or assignment that permits implementation writes.
+If the user corrects the proposal, present the revised outcome and criteria for confirmation.
+An instruction to implement an already confirmed plan covers that work. Reuse the agreement on resumption and in delegated work.
+With `three-loop-workflow`, the root conducts this exchange once and passes the confirmed terms to implementers.
+
+If the outcome, scope, material risk decision, or acceptance criteria change, pause dependent implementation.
+Bring the changed terms to the user. On confirmation, update the agreement and affected assignments. Continue independent work.
 
 ## Choose execution mode
 
@@ -82,9 +96,9 @@ Appoint a lead explicitly; do not make every executor a coordinator.
 
 ## Default execution loop
 
-1. Read applicable project instructions and select an execution mode.
+1. Read applicable project instructions and memory. For implementation, follow the user confirmation above. Select an execution mode.
    Discover delegation capabilities only when delegation or a required role needs them.
-2. Define deliverables, dependencies, ownership, shared interfaces, and integrated acceptance evidence.
+2. Map the agreed deliverables to dependencies, ownership, shared interfaces, and integrated acceptance evidence.
    Select and initialize the work records before substantive execution.
 3. Execute coordinator-owned slices through the implementation workflow. Dispatch other slices with self-contained briefs.
    Keep tightly coupled work together; split only when the benefit exceeds coordination cost.
@@ -96,10 +110,8 @@ Appoint a lead explicitly; do not make every executor a coordinator.
 
 Prioritize useful execution over intermediate reviews.
 Batch related changes; do not inspect or test after every minor edit.
-Do not repeatedly summarize finished work or ask for confirmation. Request
-input only for a consequential irreversible decision requiring approval,
-missing requirements that prevent correct execution, or an applicable safety
-constraint. Forward implementation decision requests and stop conditions to the user when required.
+Within the confirmed scope, make routine implementation decisions without further confirmation.
+Request user input for a material change to the agreement, missing requirements that affect correctness, required approvals, and implementation stop conditions.
 Honor all host-required approvals and progress updates.
 
 Avoid redundant inspections, tests, and status reports. Stop verification when
@@ -134,13 +146,12 @@ Before the first record update or recovery, read [Context continuity](references
 
 ## Durable project memory
 
-At entry, inspect the project's memory selector when present. Read only entries whose reuse conditions match the task.
-If memory has no selector, locate relevant headings without loading its entire contents.
-At completion, review available session information for qualifying changes, including removals. A review need not produce a write.
-Keep memory separate from task history and authoritative instructions. Do not append completion or no-change review entries.
-Only the root updates shared project memory. Leaves and team leads return sourced candidates through their parents.
-Give executors only relevant memory references.
-Use the context continuity memory rules for admission, replacement, expiry, and concurrent updates.
+At entry, apply matching project memory when proposing the outcome and acceptance. Use the selector or relevant headings.
+After a verified delivery, substantive feedback, or a repair that yields new evidence, identify which future decision the lesson would change.
+Follow the [project memory lifecycle](references/context-continuity.md#project-memory-lifecycle) for placement, scope, correction, and removal.
+Only the root updates shared project memory. Other agents send sourced observations through their parents.
+Tell affected active agents what changed and which output or check to adjust. Apply the same rule to later assignments.
+At closure, reconcile any remaining candidates. Leave memory untouched when nothing qualifies.
 
 ## Resource and acceptance boundaries
 

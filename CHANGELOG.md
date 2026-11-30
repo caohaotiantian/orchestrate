@@ -4,6 +4,14 @@ This file records published skill versions, with the newest version first.
 The version in `orchestrate/SKILL.md` identifies the current skill version.
 Unreleased entries describe changes before a tagged release.
 
+## 1.8.0 — 2026-11-30
+
+Unreleased.
+
+- Confirm the expected outcome, scope and acceptance before implementation or write-enabled delegation, including Direct edits.
+- Carry confirmed terms through team briefs and resumption. Bring material changes back to the user and verify the integrated result against the latest agreement.
+- Review lessons after verified deliveries, feedback and informative repairs. Notify active owners about corrections, and give subsequent agents scoped, sourced project knowledge.
+
 ## 1.7.0 — 2026-11-14
 
 Unreleased.

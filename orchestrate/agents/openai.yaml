@@ -1,4 +1,4 @@
 interface:
   display_name: "Orchestrate"
   short_description: "Schedule tasks, dependencies, and integrated acceptance"
-  default_prompt: "Use $orchestrate to schedule tasks and dependencies. Assign an implementation workflow to each change. Confirm integrated acceptance."
+  default_prompt: "Use $orchestrate to agree on the outcome and acceptance criteria with me, coordinate implementation, and verify the integrated result."

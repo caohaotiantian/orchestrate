@@ -18,6 +18,14 @@ Delegate only when the benefit justifies coordination cost or an explicit role r
 Reassess the mode when scope or dependencies change.
 Complexity alone does not require delegation when the work cannot split usefully.
 
+## Starting an implementation
+
+The root first shows the intended outcome, scope and observable acceptance criteria and asks for confirmation.
+For a small edit, a single question can name the change and its check. Read-only investigation can start immediately.
+Implementation and write-enabled assignments wait for the user's answer. If the user corrects the proposal, confirm the revised terms.
+An instruction to proceed with a previously confirmed plan carries that agreement into implementation, resumption and delegation.
+Reopen only a change that affects the agreed outcome, scope, material risk decision or acceptance. The root handles this exchange when both skills are active.
+
 ## Optional hierarchical teams
 
 Delegated work can remain flat, with the root scheduling leaves directly.
@@ -46,7 +54,7 @@ Execution mode and implementation depth are separate decisions.
 Direct execution can require Standard or Deep implementation gates, including independent review.
 Assign the same implementation workflow to parent-owned and delegated changes.
 
-Include scope, interfaces, workspace ownership, acceptance criteria, and the local plan path in each assignment.
+Pass the confirmed terms into each implementation brief. Identify the choices the executor owns, any open user decision, relevant project knowledge, interfaces, workspace ownership and the local plan path.
 Specify the starting revision and verify required uncommitted inputs before dependent implementation.
 Executors return artifact revisions, evidence, review state, and unresolved requests.
 The immediate parent resolves local scheduling requests; the root owns cross-team decisions and final integrated acceptance.
@@ -83,8 +91,12 @@ Closed tasks retain evidence receipts outside the active read route. Evidence re
 
 At entry, inspect the project memory selector and read only applicable details.
 Memory contains sourced, reusable information absent from authoritative instructions and documentation.
-A completion review may remove entries or produce no write. It does not append task history or review dates.
-Only the root writes shared project memory; leaves and team leads return sourced candidates through their immediate parent.
+Review what could change a future decision after a verified delivery, substantive feedback, or a repair that reveals something new.
+Explicit lasting preferences apply within their stated scope. One-time requests stay with the task.
+Correct superseded entries and remove stale pointers. When nothing qualifies, leave memory unchanged.
+Only the root writes shared project memory. Leaves and team leads return sourced candidates through their immediate parent.
+The root notifies affected active owners of the change they must make and checks the resulting output.
+Future agents use matching entries at intake. A successor recovers the current agreement through the named handoff.
 
 ## Example requests
 
